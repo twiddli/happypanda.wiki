@@ -1,6 +1,11 @@
+
+***
 Welcome to the happypanda wiki!
 
 # Roadmap
+In no particular order and is also subject to change.
+
+I'd love your suggestions!
 ### Implementaions
 - Automatic gallery source renaming on edit
 - Gallery source organizing (something like how iTunes organize it's files)
@@ -15,10 +20,9 @@ Welcome to the happypanda wiki!
 - Add general key shortcuts
 
 
-### Enable in settings
+### Things to be enabled in settings
 - Option: Rename gallery source
 - Visual Tab: General
 - Visual Tab: Style
 - Option: Gallery Renamer
 - Advanced Tab: Database
-
