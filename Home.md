@@ -22,6 +22,7 @@ I'd love your suggestions!
 ### Improvements
 - Improve gallery searching
    + Allow namespace & tag excluding
+- Provide an easier way of adding chapters
 
 ### Things to be enabled in settings
 - Option: Rename gallery source
