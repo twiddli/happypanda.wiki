@@ -1,2 +1,3 @@
 Welcome to the documentation!
-Features will be and settings will be documented here.
+
+Features and settings will be explained here.
