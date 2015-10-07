@@ -19,10 +19,17 @@ I'd love your suggestions!
    + Enable key and mouse shortcuts for this feature
 - Add general key shortcuts
 
-
 ### Things to be enabled in settings
 - Option: Rename gallery source
 - Visual Tab: General
 - Visual Tab: Style
 - Option: Gallery Renamer
 - Advanced Tab: Database
+
+### Technical
+- Lots of refactoring!
+- add tests in beta
+   + Use Travis after this
+
+### Far-fetched
+- G.e-hentai/Exhentai + other sites -browser for easier gallery downloading
