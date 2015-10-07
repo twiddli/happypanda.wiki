@@ -19,6 +19,10 @@ I'd love your suggestions!
    + Enable key and mouse shortcuts for this feature
 - Add general key shortcuts
 
+### Improvements
+- Improve gallery searching
+   + Allow namespace & tag excluding
+
 ### Things to be enabled in settings
 - Option: Rename gallery source
 - Visual Tab: General
