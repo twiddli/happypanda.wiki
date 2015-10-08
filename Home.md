@@ -6,7 +6,7 @@ Welcome to the happypanda wiki!
 In no particular order and is also subject to change.
 
 I'd love your suggestions!
-### Implementaions
+### Implementations
 - Automatic gallery source renaming on edit
 - Gallery source organizing (something like how iTunes organize it's files)
 - Database and thumbnail cache reset
