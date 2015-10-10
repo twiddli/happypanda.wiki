@@ -24,6 +24,7 @@ I'd love your suggestions!
    + Allow namespace & tag excluding
 - Provide an easier way of adding chapters
 - Gallery metadata window overhaul
+- Provide other sources for metadata fetching
 
 ### Things to be enabled in settings
 - Option: Rename gallery source
