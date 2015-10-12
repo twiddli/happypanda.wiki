@@ -18,6 +18,7 @@ I'd love your suggestions!
 - Add switching backwards and forward between search terms/results
    + Enable key and mouse shortcuts for this feature
 - Add general key shortcuts
+- Include metadata from cbz/cbr archives when importing
 
 ### Improvements
 - Improve gallery searching
