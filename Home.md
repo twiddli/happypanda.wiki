@@ -28,6 +28,7 @@ I'd love your suggestions!
 - Improve auto metadata fetcher 
    + Provide other sources for metadata fetching
    + Increase rate of finding galleries by improving methods used to search for a gallery
+   + Provide a way to block certain languages
 
 ### Things to be enabled in settings
 - Option: Rename gallery source
