@@ -19,6 +19,7 @@ I'd love your suggestions!
    + Enable key and mouse shortcuts for this feature
 - Add general key shortcuts
 - Include metadata from cbz/cbr archives when importing
+- Series namespaces [#28](/pewpews/happypanda/issues/28)
 
 ### Improvements
 - Improve gallery searching
