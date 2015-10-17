@@ -20,6 +20,12 @@ I'd love your suggestions!
 - Add general key shortcuts
 - Include metadata from cbz/cbr archives when importing
 - Series namespaces [#28](/pewpews/happypanda/issues/28)
+- Advanced duplicate checker
+   + Compare image hashes
+   + Provide more info about each gallery in the popup
+- Gallery pages
+- Import gallery metadata from text files in same folder/archive
+   + Export gallery metadata?
 
 ### Improvements
 - Improve gallery searching
