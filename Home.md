@@ -26,6 +26,7 @@ I'd love your suggestions!
 - Gallery pages
 - Import gallery metadata from text files in same folder/archive
    + Export gallery metadata?
+- Manage the temp directory so it doesn't become too big
 
 ### Improvements
 - Improve gallery searching
