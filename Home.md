@@ -26,7 +26,8 @@ I'd love your suggestions!
 - Improve gallery searching
    + Allow namespace & tag excluding
 - Provide an easier way of adding chapters
-- Gallery metadata window overhaul
+- Gallery metadata window redesign
+- Gallery tableview redesign
 - Improve auto metadata fetcher 
    + Provide other sources for metadata fetching
    + Increase rate of finding galleries by improving methods used to search for a gallery
