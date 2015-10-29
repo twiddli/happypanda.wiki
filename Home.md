@@ -35,6 +35,7 @@ I'd love your suggestions!
 
 ### Things to be enabled in settings
 - Option: Rename gallery source
+- Option: Scroll to newly added gallery
 - Visual Tab: General
 - Visual Tab: Style
 - Option: Gallery Renamer
