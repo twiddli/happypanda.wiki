@@ -1,4 +1,3 @@
-# Roadmap
 In no particular order and is also subject to change. Sometimes I implement things that aren't even on this list! 
 
 I'd love your suggestions!
