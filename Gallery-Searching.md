@@ -1,3 +1,5 @@
+# Slated for v0.26
+
 #### Constrains
 - `" (quote)`, ` (whitespace)`(unless in quotes), `, (comma)`, `: (semi-colon)`, `[ (starting bracket)` and `] (closing bracket)` are **ignored** and not included in the search
 - terms and namespaces are separated by ` (white space)` (if not in quotes) and/or a `, (comma)`
