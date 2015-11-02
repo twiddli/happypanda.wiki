@@ -7,7 +7,6 @@ I'd love your suggestions!
 - Gallery type colors and tags colors [#41](https://github.com/Pewpews/happypanda/issues/41)
     + Ability to choose which type/tag is shown with which color
 - Add general key shortcuts
-- Include metadata from cbz/cbr archives when importing
 - Series namespaces [#28](/pewpews/happypanda/issues/28)
 - Advanced duplicate checker
    + Compare image hashes
