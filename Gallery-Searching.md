@@ -1,4 +1,4 @@
-# Slated for v0.26
+This guide can also be found in Happypanda `Settings -> About -> Search Guide`
 
 #### Constrains
 - `" (quote)`, ` (whitespace)`(unless in quotes), `, (comma)`, `: (semi-colon)`, `[ (starting bracket)` and `] (closing bracket)` are **ignored** and not included in the search
