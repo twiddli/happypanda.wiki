@@ -1,7 +1,7 @@
 # Happypanda Wiki
 Welcome to the happypanda wiki!
 
-Happypanda is a manga/doujin management progam which aims to make it easier for you to manage your manga/doujins by providing features such as gallery searching, putting namespace & tags on galleries, automatically fetch metadata from selected sites, and lots more!
+Happypanda is a manga/doujin management progam that aims to make it easier for you to manage your manga/doujins by providing features such as gallery searching, putting namespace & tags on galleries, automatically fetch metadata from selected sites, and lots more!
 
 # Bug Reporting
 When you encounter a bug, I encourage you to follow these steps to make it easier for me to troubleshoot.
