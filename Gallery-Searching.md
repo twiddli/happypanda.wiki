@@ -1,6 +1,6 @@
-This guide can also be found in Happypanda `Settings -> About -> Search Guide`
+>This guide can also be found in Happypanda `Settings -> About -> Search Guide`
 
-#### Constrains
+#### Constraints
 - `" (quote)`, ` (whitespace)`(unless in quotes), `, (comma)`, `: (semi-colon)`, `[ (starting bracket)` and `] (closing bracket)` are **ignored** and not included in the search
 - terms and namespaces are separated by ` (white space)` (if not in quotes) and/or a `, (comma)`
 - to include *whitespace* you must put the *term* in quotes: `"this is a valid term"`
@@ -25,7 +25,7 @@ This guide can also be found in Happypanda `Settings -> About -> Search Guide`
 - Clicking on the search icon on the search bar will give you more options to search with
 
 #### Special namespaced tags
-They work just like normal namespaced tags, meaning that the *constrains* above also apply to them!
+They work just like normal namespaced tags, meaning that the *constraints* above also apply to them!
 
 - **Reserved** means that it shouldn't be used on your galleries. It **won't** be searched for in your gallery.
 - `term` means... well, your term.. what you want to search for.. any kind of characters not in **Constrains** above
