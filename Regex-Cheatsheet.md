@@ -1,4 +1,4 @@
-This cheat sheet can also be found in Happypanda `Settings -> About -> Regex Cheatsheet`
+>This cheat sheet can also be found in Happypanda `Settings -> About -> Regex Cheatsheet`
 
 #### Characters I
 
