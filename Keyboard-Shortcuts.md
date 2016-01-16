@@ -1,3 +1,5 @@
+>This can also be found in Happypanda `Settings -> About -> Keyboard Shortcuts`
+
 #####The not so obvious keyboard shortcuts:
 
 -----------------
