@@ -21,7 +21,6 @@
    + `ns:[term, -term1, term2, ...]` -> equivalent to `ns:term`, `-ns:term1`, `ns:term2`
 - `ns:-term` is **NOT** equivalent to `-ns:term`
 - You can enchance your search with regex. Regex can be used *anywhere* in your search terms
-   + Enable *regex* in settings
 - Clicking on the search icon on the search bar will give you more options to search with
 
 #### Special namespaced tags
