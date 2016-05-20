@@ -40,6 +40,7 @@ Namespaced tag(s)|Reserved|Filtered galleries|Operator
 `status:none`, `status:null`|*|Galleries with **no** status set
 `language:none`, `language:null`|*|Galleries with **no** language set
 `type:none`, `type:null`|*|Galleries with **no** type set
+`path:none`, `path:null`|*|Galleries that has been **moved/deleted** from the filesystem
 `descr:none`, `descr:null`, `description:none`, `description:null`|*|Galleries with **no** description set
 `"pub date":none`, `"pub date":null`, `pub_date:none`, `pub_date:null`, `publication:none`, `publication:null`|*|Galleries with **no** publication date set
 `title:term`||Galleries with `term` in their title **OR** has matching namespace & tag
