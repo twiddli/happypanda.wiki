@@ -54,3 +54,4 @@ Namespaced tag(s)|Reserved|Filtered galleries|Operator
 `date_added:date`, `"date added":date`||Galleries added on `date` **OR** has matching namespace & tag | *
 `pub_date:date`, `"pub date":date`, `publication:date`||Galleries published on `date` **OR** has matching namespace & tag | *
 `last_read:date`, `"last read":date`||Galleries last read on `date` **OR** has matching namespace & tag | *
+`rating:integer`, `stars:integer`||Galleries that has been rated `integer` **OR** has matching namespace & tag | *
