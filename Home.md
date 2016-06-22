@@ -23,4 +23,4 @@ and a description of how you reproduced the error/bug.
 2. You have 3 options of contacting me:
    - Go to the github repo [issue page](https://github.com/Pewpews/happypanda/issues) and create a new issue
    - Enter the gitter chat [here](https://gitter.im/Pewpews/happypanda) and tell me about your issue
-   - If for some reason you don't want anything to do with github, feel free to email me: `happypandabugs@gmail.com`
+   - If for some reason you don't want anything to do with github, feel free to email me: `happypanda@pewpew.moe`
