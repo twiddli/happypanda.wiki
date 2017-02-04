@@ -1,3 +1,5 @@
+#### Read everything!!
+
 To update you need to **overwrite** your previous installation. You won't lose your current database. Backups are made just before any database upgrade/rebuild in case something goes wrong. These can be found in the `DB` folder.
 
 People running from source can also update like this:
